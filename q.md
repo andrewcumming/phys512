@@ -15,6 +15,10 @@ $$v_{n+1} = v_n - h x_n$$
 $$x_{n+1} = x_n + h v_{n+1}.$$
 Show that this update is (i) symplectic and (ii) conserves the quantity $$x^2+v^2-hxv$$. Explain why this is useful.
 
+5. The Euler method is
+$$y(t+h) = y(t) + h f(t,y).$$
+How does the error in the step scale with $h$? You use the Euler method to integrate from $t=0$ to $t=1$. If you make $h$ two times smaller, how much would this reduce the integration error?
+
 
 ## Section B
 
@@ -31,3 +35,14 @@ or other parameters.
 
 2. You want to solve for the eigenmodes of a string with mass density per unit length given by an arbitrary function $\rho(x)$. The string is clamped at one end ($x=0$) and left free at the other ($x=1$).
 
+3. You need to numerically solve Schrödinger's equation
+$$-{\hbar^2\over 2m}{d^2\psi\over dx^2} + V(x)\psi(x) = E \psi(x)$$
+for the potential
+$$V(x) =
+\begin{cases}
+V_1 & x < 0, \\
+V_2  & 0\leq x\leq 1 \\
+V_3 & x>1,
+\end{cases}
+$$
+where $V_1$, $V_2$ and $V_3$ are constants.
