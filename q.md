@@ -19,6 +19,10 @@ Show that this update is (i) symplectic and (ii) conserves the quantity $$x^2+v^
 $$y(t+h) = y(t) + h f(t,y).$$
 How does the error in the step scale with $h$? You use the Euler method to integrate from $t=0$ to $t=1$. If you make $h$ two times smaller, how much would this reduce the integration error?
 
+6. What is a Jacobian matrix? Give an example of a numerical application where you would use a Jacobian and explain why the Jacobian is needed in that case.
+
+7. Explain the idea behind Newton's method for finding the root of a nonlinear equation.
+
 
 ## Section B
 
@@ -46,3 +50,5 @@ V_3 & x>1,
 \end{cases}
 $$
 where $V_1$, $V_2$ and $V_3$ are constants.
+
+4. You need to find the volume of a unit sphere in $N$ dimensions, ie. the volume of the region where $\sum_{i=1}^N x_i^2\leq 1$, accurate to 1 part in a thousand. In your answer discuss how you could make the calculation as efficient as possible.
