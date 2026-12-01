@@ -64,6 +64,9 @@ project:
         - file: spectral_chebyshev.md
         - file: spectral_burgers.md
         - file: solutions_spectral.ipynb
+    - title: 'Performance'
+      children:
+        - file: performance.ipynb
     - title: 'Assignments'
       children:
         - file: 'hw1.md'
