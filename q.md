@@ -23,6 +23,8 @@ How does the error in the step scale with $h$? You use the Euler method to integ
 
 7. Explain the idea behind Newton's method for finding the root of a nonlinear equation.
 
+8. Explain as carefully as you can why `0.1 == 0.10000001` in Python evaluates to `False` whereas `0.1 == 0.10000000000000001` evaluates to `True`.
+
 
 ## Section B
 
