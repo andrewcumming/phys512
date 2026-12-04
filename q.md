@@ -13,7 +13,7 @@ What values of $\alpha$ give a stable method?
 4. The Euler-Cromer update for the simple harmonic oscillator is
 $$v_{n+1} = v_n - h x_n$$
 $$x_{n+1} = x_n + h v_{n+1}.$$
-Show that this update is (i) symplectic and (ii) conserves the quantity $$x^2+v^2-hxv$$. Explain why this is useful.
+Show that this update is (i) symplectic and (ii) conserves the quantity $$x^2+v^2-hxv.$$ Explain why this is useful.
 
 5. The Euler method is
 $$y(t+h) = y(t) + h f(t,y).$$
@@ -25,6 +25,7 @@ How does the error in the step scale with $h$? You use the Euler method to integ
 
 8. Explain as carefully as you can why `0.1 == 0.10000001` in Python evaluates to `False` whereas `0.1 == 0.10000000000000001` evaluates to `True`.
 
+9. Explain what is meant by the *condition number* of a matrix. Why is large condition number a problem and what can you do to fix it?
 
 ## Section B
 
