@@ -52,3 +52,5 @@ $$
 where $V_1$, $V_2$ and $V_3$ are constants.
 
 4. You need to find the volume of a unit sphere in $N$ dimensions, ie. the volume of the region where $\sum_{i=1}^N x_i^2\leq 1$, accurate to 1 part in a thousand. In your answer discuss how you could make the calculation as efficient as possible.
+
+5. You need to calculate the second derivative $d^2f/dx^2$ of a function $f(x)$ at a particular value of $x$ and get the most accurate answer that you can.
