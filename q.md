@@ -25,7 +25,8 @@ How does the error in the step scale with $h$? You use the Euler method to integ
 
 8. Explain as carefully as you can why `0.1 == 0.10000001` in Python evaluates to `False` whereas `0.1 == 0.10000000000000001` evaluates to `True`.
 
-9. Explain what is meant by the *condition number* of a matrix. Why is large condition number a problem and what can you do to fix it?
+9. Explain what is meant by the *condition number* of a matrix. Give an example of a situation where a matrix with large condition number could cause a problem and what you would do to fix it.
+
 
 ## Section B
 
