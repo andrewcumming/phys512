@@ -86,6 +86,7 @@ project:
             - file: solutions_hw4.ipynb
             - file: solutions_hw5.ipynb
             - file: solutions_hw6.ipynb
+            - file: solutions_hw7.ipynb
         - file: solutions_midterm.md
         - file: q.md
 site:
