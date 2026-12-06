@@ -27,6 +27,7 @@ How does the error in the step scale with $h$? You use the Euler method to integ
 
 9. Explain what is meant by the *condition number* of a matrix. Give an example of a situation where a matrix with large condition number could cause a problem and what you would do to fix it.
 
+10. You are solving the diffusion equation in 2-dimensions with an implicit timestep on a 128x128 grid. How much memory would you expect this calculation to use?
 
 ## Section B
 
@@ -58,3 +59,7 @@ where $V_1$, $V_2$ and $V_3$ are constants.
 4. You need to find the volume of a unit sphere in $N$ dimensions, ie. the volume of the region where $\sum_{i=1}^N x_i^2\leq 1$, accurate to 1 part in a thousand. In your answer discuss how you could make the calculation as efficient as possible.
 
 5. You need to calculate the second derivative $d^2f/dx^2$ of a function $f(x)$ at a particular value of $x$ and get the most accurate answer that you can.
+
+6. You need to write a code that calculates the electric potential $\phi(\mathbf{r})$ around a capacitor made up of square parallel plates of size $L$x$L$ separated by distance $d$ with a voltage difference $V$ between the plates.
+
+
