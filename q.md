@@ -60,6 +60,7 @@ where $V_1$, $V_2$ and $V_3$ are constants.
 
 5. You need to calculate the second derivative $d^2f/dx^2$ of a function $f(x)$ at a particular value of $x$ and get the most accurate answer that you can.
 
-6. You need to write a code that calculates the electric potential $\phi(\mathbf{r})$ around a capacitor made up of square parallel plates of size $L$x$L$ separated by distance $d$ with a voltage difference $V$ between the plates.
+6. You need to write a code that solves Laplace's equation $\nabla^2\phi=0$ to calculate the electric potential $\phi(\mathbf{r})$ around a capacitor made up of square parallel plates of size $L$x$L$ separated by distance $d$ with a voltage difference $V$ between the plates.
 
-
+7. You need to generate a set of particle speeds randomly chosen from the Maxwell-Boltzmann distribution
+$$f(v) dv = \left({m\over 2\pi k_BT}\right)^{3/2} 4\pi v^2 \exp\left(-{mv^2\over 2k_BT}\right)\ dv.$$
