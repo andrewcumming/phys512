@@ -63,4 +63,4 @@ where $V_1$, $V_2$ and $V_3$ are constants.
 6. You need to write a code that solves Laplace's equation $\nabla^2\phi=0$ to calculate the electric potential $\phi(\mathbf{r})$ around a capacitor made up of square parallel plates of size $L$x$L$ separated by distance $d$ with a voltage difference $V$ between the plates.
 
 7. You need to generate a set of particle speeds randomly chosen from the Maxwell-Boltzmann distribution
-$$f(v) dv = \left({m\over 2\pi k_BT}\right)^{3/2} 4\pi v^2 \exp\left(-{mv^2\over 2k_BT}\right)\ dv.$$
+$$f(v) dv = \left({m\over 2\pi k_BT}\right)^{3/2} 4\pi v^2 \exp\left(-{mv^2\over 2k_BT}\right)\ dv.$$ How would you do this using (1) a random number generator that produces uniformly distributed numbers between 0 and 1, (2) a random number generator that gives you samples from a Gaussian distribution with unit standard deviation.
